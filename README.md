@@ -32,6 +32,3 @@ This project supports several operations similar to SQL commands:
 - No external database
 
 ---
-
-## 📁 Project Structure
-
